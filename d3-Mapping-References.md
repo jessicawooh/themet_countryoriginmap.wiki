@@ -22,7 +22,9 @@ https://bl.ocks.org/mbostock/4330486
 
 https://vida.io/gists/TWNbJrHvRcR3DeAZq
 
-Globe Links: 
 https://gist.github.com/dnprock/bb5a48a004949c7c8c60
+
+Globe Links: 
 http://bl.ocks.org/KoGor/5994804
+
 http://bl.ocks.org/KoGor/7024546
